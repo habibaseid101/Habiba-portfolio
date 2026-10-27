@@ -40,7 +40,7 @@ h3{
 ================================================================
 =============================*/
 header{
-    background-color: #14213d;
+    background-color: #080d1c;
     color:#ffffff;
     padding:20px 8%;
 }
@@ -80,9 +80,9 @@ nav h2{
 ===================================*/
 
 main{
-    width:84%;
-    max-width: 1100px;
-    margin:40px auto;
+    width:100%;
+    max-width: 100px;
+    margin: 0 auto;
 }
 
 section{
@@ -129,38 +129,76 @@ section{
 =====================================*/
 
 .home-page {
-    display: flex;
-    flex-direction:column ;
-    gap:25px;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
 }
+
 
 .hero {
- background: linear-gradient(135deg,#14213d,#0077b6); 
+ background: linear-gradient(120deg,#10172f,#202c57); 
  color:#ffffff;
- padding: 60px 35px; 
- border-radius: 14px; 
- text-align: center;
- box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+ padding: 35px 8%; 
+ border-radius: 0;
+ box-shadow: none;
+ text-align: left;
+ min-height: 300px;
+ display: flex; 
+ flex-direction: row;
+ align-items: center;
+ justify-content: space-between;
+ gap: 40px;
+
 }
 
 
+.hero-text {
+    flex:1;
+    margin-bottom: 8px;
+}
 .hero h1 {
     font-size: 42px;
-    margin-bottom: 15px;
+    color:#ffffff;
+    margin-bottom: 8px;
 }
 .hero h2 {
-    font-size: 25px;
-    color:#fca311;
-    margin-bottom: 15px;
+    color: #c4b5fd;
+    margin-bottom: 8px;
+    font-size: 24px;
 }
-.hero hp {
-    max-width: 700px;
-    margin-bottom: 0 auto 20px;
-    font-size: 17px;
+.hero p {
+    max-width: 480px;
+    margin: 10px o;
+    font-size: 16px;
+     
+}
+.hero.intro {
+    color:#a78bfa;
+    font-size: 20px;
+    font-weight:bold
+}
+.profile-photo {
+    
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #a78bfa;
+    flex-shrink: 0;
+    margin: 0;
+
 }
 .hero.button {
-    margin-top: 10px;
+    margin: 12px 8px 0 0;
+    background-color: #7950f2;
+    border: 1px solid #a78bfa;
 }
+.hero.button:hover {
+    background-color: #5f3dc4;
+    color:#ffffff;
+}
+
 
 /*=========================================================================
 ==================================
@@ -381,7 +419,7 @@ contact-card {
 ================================================================
 ======================================*/
 footer {
-    background-color: #14213d;
+    background-color: #080d1c;
     color: #ffffff;
     text-align: center;
     padding: 22px 15px;
@@ -573,9 +611,82 @@ nav a{
     transition:color 0.3s ease;
 }
 nav a:hover {
-    color:#fca311;
+    color:#8b5cf6;
 }
+/*=========================================================
+======================================
+purple button style
+=========================================================
+==========================================*/
+button,
+.btn {
+    background-color: #7c3aed;
+    color:#ffffff;
+    border:none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration:none;
+}
+button:hover,
+.btn:hover {
+    background-color: #6d28d9;
+}
+/*===========================================================
+=============================
+19.home section
+======================================================================
+==============================*/
+.hero {
+    background: linear-gradient(135deg,#0b1026,#241044);
+    color:#ffffff;
+    padding: 80px 8%;
+    min-height: 450px;
+    
+}
+.hero h1 {
 
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.hero span {
+    color: #fa78bf;
+}
+.hero img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: #8b5cf6;
+}
+/*profile photo*/
+,.profile-photo {
+    width: 220px;
+    height: 220px;
+    object-fit:cover;
+    border-radius:  50%;
+    border: 3px solid #8b5cf6;
+}
+/*home section*/
+.hero {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    text-align: left;
+}
+.hero-text {
+    flex:1;
+}
+.profile-photo {
+    flex-shrink: 0;
+    margin: 0;
+}
 
 
 
