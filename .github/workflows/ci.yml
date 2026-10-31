@@ -1,0 +1,29 @@
+name: Portfolio CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  check-portfolio:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get project files
+        uses: actions/checkout@v4
+
+      - name: Check required files
+        run: |
+          test -f index.html
+          test -f about.html
+          test -f skills.html
+          test -f projects.html
+          test -f contact.html
+          test -f style.css
+
+      - name: CI completed
+        run: echo "Portfolio checks passed!"
