@@ -955,3 +955,148 @@ button:focus-visible {
         grid-template-columns: 1fr;
     }
 }
+```css
+/* PROJECTS PAGE */
+
+.projects-body {
+    background: #f4f3fb;
+}
+
+.projects-page {
+    width: 90%;
+    max-width: 1150px;
+    margin: 50px auto;
+}
+
+.projects-intro {
+    text-align: center;
+    padding: 40px 25px;
+    margin-bottom: 35px;
+    color: white;
+    background: linear-gradient(135deg, #101a40, #6541a5);
+    border-radius: 18px;
+}
+
+.projects-intro h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.projects-intro p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.projects-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    border: 1px solid #e2dcf5;
+    border-top: 5px solid #8950ff;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.13);
+}
+
+.project-number {
+    color: #8950ff;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.project-card h2 {
+    color: #172044;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.project-card strong {
+    color: #172044;
+}
+
+@media (max-width: 650px) {
+    .projects-list {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-intro h1 {
+        font-size: 29px;
+    }
+}
+```
+/* SKILLS PAGE INTRO - MATCH ABOUT AND PROJECTS */
+
+.skills-body {
+    background: #f4f3fb;
+}
+
+.skills-page {
+    width: 90%;
+    max-width: 1150px;
+    margin: 50px auto;
+}
+
+.skills-intro {
+    text-align: center;
+    padding: 40px 25px;
+    margin-bottom: 35px;
+    color: white;
+    background: linear-gradient(135deg, #101a40, #6541a5);
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.skills-intro span {
+    color: #c4aaff;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.skills-intro h1 {
+    color: white;
+    font-size: 36px;
+    margin: 12px 0 15px;
+}
+
+.skills-intro p {
+    color: #f0edff;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.skills-page .skills-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+@media (max-width: 650px) {
+    .skills-page .skills-list {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-intro h1 {
+        font-size: 29px;
+    }
+}
