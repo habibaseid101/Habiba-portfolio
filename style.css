@@ -132,6 +132,12 @@ section {
     display: flex;
     flex-direction: column;
     gap: 16px;
+    .home-page .hero:has(img) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
 }
 .home-page>section {
     margin: 0;
@@ -1669,3 +1675,743 @@ button:focus-visible {
         transition: none;
     }
 }
+
+/* =========================================
+   NEW HOMEPAGE DESIGN - HABIBA SEID
+========================================= */
+
+.home-body {
+    background: #f5f4fc;
+    color: #263238;
+}
+
+/* HEADER */
+
+.home-header {
+    background: #101936;
+    padding: 22px 7%;
+    border-bottom: 1px solid #343b68;
+}
+
+.home-header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.home-logo {
+    color: #b69aff;
+    font-size: 25px;
+    white-space: nowrap;
+}
+
+.home-logo span {
+    color: white;
+    font-weight: 600;
+}
+
+.home-header .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.home-header .nav-links a {
+    color: #eeeeff;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.home-header .nav-links a:hover,
+.home-header .nav-links a.active {
+    color: #b69aff;
+}
+
+/* MAIN HOMEPAGE */
+
+.home-page {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* HERO SECTION */
+
+.home-page .hero {
+    min-height: 590px;
+    padding: 75px 9%;
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    align-items: center;
+    gap: 55px;
+
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            #302477,
+            transparent 38%
+        ),
+        linear-gradient(
+            120deg,
+            #101936,
+            #1c2050,
+            #29205e
+        );
+
+    color: white;
+    text-align: left;
+    overflow: hidden;
+    border-radius: 0;
+}
+
+/* HERO TEXT */
+
+.hero-text {
+    max-width: 680px;
+    min-width: 0;
+    animation: homeFade 1s ease;
+}
+
+.hero-label {
+    display: inline-block;
+    color: #c4aaff;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2.5px;
+    margin-bottom: 22px;
+    padding: 10px 16px;
+    background: rgba(165, 138, 255, 0.12);
+    border: 1px solid rgba(182, 154, 255, 0.3);
+    border-radius: 25px;
+}
+
+.code-icon {
+    color: #b69aff;
+    font-weight: bold;
+    font-size: 17px;
+    margin-right: 7px;
+}
+
+/* MAIN HEADING */
+
+.home-page .hero h1 {
+    color: white;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.home-page .hero h1 .hero-name {
+    display: block;
+    color: #b69aff;
+    margin-top: 8px;
+}
+
+.home-page .hero h2 {
+    color: #e0d5ff;
+    font-size: 25px;
+    margin-bottom: 14px;
+}
+
+.home-page .hero h3 {
+    color: #b69aff;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.home-page .hero .description {
+    color: #e1e1f0;
+    max-width: 560px;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+/* BUTTONS */
+
+.home-page .hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 32px;
+}
+
+.home-page .hero-buttons .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 23px;
+    margin: 0;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.home-page .primary-button {
+    background: linear-gradient(90deg, #8950ff, #6428ed);
+    color: white;
+    border: 2px solid transparent;
+}
+
+.home-page .primary-button:hover {
+    background: #a58aff;
+    color: #101936;
+    transform: translateY(-4px);
+}
+
+.home-page .secondary-button {
+    background: transparent;
+    border: 2px solid #a58aff;
+    color: white;
+}
+
+.home-page .secondary-button:hover {
+    background: #a58aff;
+    color: #101936;
+    transform: translateY(-4px);
+}
+
+/* HIGHLIGHTS */
+
+.home-page .highlights {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 12px;
+    padding: 20px 0 0;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    border-bottom: none;
+    background: transparent;
+    color: white;
+    width: 100%;
+}
+
+.home-page .highlight {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 13px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.home-page .highlight:hover {
+    background: rgba(165,138,255,0.2);
+    transform: translateY(-4px);
+}
+
+.home-page .highlight span {
+    font-size: 22px;
+}
+
+.home-page .highlight p {
+    color: #eeeeff;
+    font-size: 12px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* PROFILE PHOTO */
+
+.hero-image-area {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    animation: homeFade 1.2s ease;
+}
+
+.home-page .hero .profile-photo {
+    position: relative;
+    z-index: 2;
+    width: 310px;
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 45% 45% 20px 20px;
+    border: 5px solid #b69aff;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.35);
+    transition: transform 0.4s ease;
+}
+
+.home-page .hero .profile-photo:hover {
+    transform: translateY(-7px) scale(1.02);
+}
+
+/* PHOTO DECORATION */
+
+.photo-decoration {
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    background: linear-gradient(135deg, #8950ff, #b69aff);
+    border-radius: 50%;
+    filter: blur(2px);
+    opacity: 0.35;
+}
+
+.photo-caption {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    background: #252052;
+    border: 1px solid #6951a6;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    margin-top: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.online-dot {
+    width: 9px;
+    height: 9px;
+    background: #65df9a;
+    border-radius: 50%;
+}
+
+/* BOTTOM MESSAGE */
+
+.home-page .home-bottom {
+    background: #f5f4fc;
+    padding: 28px 15px;
+    text-align: center;
+    margin: 0;
+}
+
+.home-bottom p {
+    color: #42346e;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.home-bottom span {
+    color: #8950ff;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+/* FOOTER */
+
+.home-footer {
+    background: #101936;
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+    border-top: 1px solid #343b68;
+}
+
+.home-footer p {
+    font-size: 14px;
+}
+
+/* ANIMATION */
+
+@keyframes homeFade {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .home-page .hero {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 25px;
+        padding: 55px 5%;
+    }
+
+    .home-page .hero .profile-photo {
+        width: 250px;
+        height: 290px;
+    }
+
+    .photo-decoration {
+        width: 270px;
+        height: 270px;
+    }
+
+    .home-header {
+        padding: 20px 5%;
+    }
+
+    .home-header .nav-links {
+        gap: 14px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .home-header nav {
+        flex-direction: column;
+        text-align: center;
+        gap: 18px;
+    }
+
+    .home-logo {
+        font-size: 22px;
+    }
+
+    .home-header .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 17px;
+    }
+
+    .home-header .nav-links a {
+        font-size: 13px;
+    }
+
+    .home-page .hero {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 20px;
+        gap: 40px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-label {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+
+    .home-page .hero h1 {
+        font-size: 38px;
+    }
+
+    .home-page .hero h2 {
+        font-size: 21px;
+    }
+
+    .home-page .hero h3 {
+        font-size: 14px;
+    }
+
+    .home-page .hero .description {
+        font-size: 14px;
+    }
+
+    .home-page .hero-buttons {
+        justify-content: center;
+    }
+
+    .home-page .highlights {
+        justify-content: center;
+    }
+
+    .home-page .highlight {
+        justify-content: center;
+    }
+
+    .home-page .hero .profile-photo {
+        width: 235px;
+        height: 270px;
+    }
+
+    .photo-decoration {
+        width: 250px;
+        height: 250px;
+    }
+
+    .home-bottom p {
+        font-size: 13px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .home-page .hero h1 {
+        font-size: 32px;
+    }
+
+    .home-page .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .home-page .hero-buttons .button {
+        width: 100%;
+    }
+
+    .home-page .hero .profile-photo {
+        width: 205px;
+        height: 240px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-text,
+    .hero-image-area {
+        animation: none;
+    }
+
+    .home-page .hero *,
+    .home-header a {
+        transition: none;
+    }
+}
+/* HOMEPAGE FINAL SPACING */
+
+.home-page .hero {
+    min-height: auto;
+    padding-top: 65px;
+    padding-bottom: 55px;
+}
+
+.home-page .highlights {
+    margin-top: 10px;
+}
+
+.home-page .home-bottom {
+    background: #101936;
+    padding: 22px 15px;
+}
+
+.home-bottom p {
+    color: #e0d5ff;
+}
+
+.home-footer {
+    padding: 18px;
+}
+
+/* BEAUTIFUL ANIMATED HOMEPAGE BACKGROUND */
+
+.home-page .hero {
+    background:
+        radial-gradient(circle at 85% 20%,
+        rgba(160, 90, 255, 0.25),
+        transparent 35%),
+        radial-gradient(circle at 10% 80%,
+        rgba(80, 60, 200, 0.22),
+        transparent 35%),
+        linear-gradient(135deg,
+        #080f2c,
+        #17164b,
+        #241653);
+
+    position: relative;
+}
+
+/* PROFILE PHOTO */
+
+.home-page .hero .profile-photo {
+    border: 4px solid #c49aff;
+    border-radius: 45% 45% 20px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #d8baff,
+        #9870e8,
+        #e9caff
+    );
+
+    box-shadow:
+        0 0 20px rgba(173, 116, 255, 0.5),
+        0 0 45px rgba(139, 70, 255, 0.3);
+
+    transition: 0.4s ease;
+}
+
+.home-page .hero .profile-photo:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 0 35px #a66cff;
+}
+
+/* ANIMATED BUTTONS */
+
+.home-page .hero-buttons .button {
+    transition: all 0.3s ease;
+}
+
+.home-page .hero-buttons .button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(155, 90, 255, 0.4);
+}
+
+/* INTERACTIVE CARDS */
+
+.home-page .highlight {
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.home-page .highlight:hover {
+    transform: translateY(-8px);
+    border-color: #b69aff;
+    box-shadow: 0 8px 25px rgba(155, 90, 255, 0.2);
+}
+
+/* SMOOTH PAGE ANIMATION */
+
+.hero-text {
+    animation: slideIn 1s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* BEAUTIFUL DECORATIVE GALAXY SYMBOLS */
+
+.star-field::before {
+    content: "✦     ✧       ⋆       ✨       ✧";
+
+    position: absolute;
+    inset: 10% 0 auto 0;
+    height: 80%;
+
+    color: #f4dfff;
+    font-size: 24px;
+    letter-spacing: 30px;
+    line-height: 100px;
+
+    text-shadow:
+        0 0 8px #fff,
+        0 0 18px #c084fc,
+        0 0 30px #a855f7;
+
+    animation: sparkle 3s ease-in-out infinite alternate;
+}
+
+.star-field::after {
+    content: "⋆       ✧       ✦       ⋆       ✨";
+
+    position: absolute;
+    inset: 35% 0 auto 10%;
+
+    color: #ffe7b3;
+    font-size: 20px;
+    letter-spacing: 35px;
+    line-height: 130px;
+
+    text-shadow: 0 0 15px #d8a5ff;
+
+    animation: sparkle 4s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes sparkle {
+    from {
+        opacity: 0.35;
+        transform: translateY(5px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(-8px) scale(1.08);
+    }
+}
+
+/* GLOWING CRESCENT MOON */
+
+.moon-decoration {
+    position: absolute;
+    top: 65px;
+    right: 100px;
+
+    width: 75px;
+    height: 75px;
+
+    background: #fff1b8;
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 12px #fff1b8,
+        0 0 25px #e9baff,
+        0 0 45px #bd83ff;
+
+    z-index: 1;
+    pointer-events: none;
+
+    animation: moonFloat 4s ease-in-out infinite;
+}
+
+/* Create crescent shape */
+
+.moon-decoration::after {
+    content: "";
+    position: absolute;
+
+    width: 68px;
+    height: 68px;
+
+    top: -12px;
+    left: 23px;
+
+    background: #21105e;
+    border-radius: 50%;
+}
+
+@keyframes moonFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* Mobile screen */
+
+@media (max-width: 600px) {
+    .moon-decoration {
+        width: 45px;
+        height: 45px;
+        top: 25px;
+        right: 25px;
+    }
+
+    .moon-decoration::after {
+        width: 42px;
+        height: 42px;
+        top: -7px;
+        left: 15px;
+    }
+}
+
+
+
+
